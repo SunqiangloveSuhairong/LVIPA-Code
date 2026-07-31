@@ -93,10 +93,10 @@ data/
 Due to space limitations of the supplementary material, not all datasets used in the paper are included in this package. The remaining datasets can be downloaded from the following website(s):
 
 * MNIST link 1: `https://github.com/ChuanbinZhang/Multi-view-datasets`
-* FlickerAnimal13 link 2: `https://anonymous.4open.science/r/multi-view-datasets-6052/`
+* FlickrAnimal13 link 2: `https://anonymous.4open.science/r/multi-view-datasets-6052/`
 * LandUse21 link 3: `https://github.com/thomaslin1990/Multi-View-Clustering-Papers/blob/main/data%20loader/data/LandUse-21.mat`
 * COIL20 link 4: `https://github.com/jundongl/scikit-feature/blob/master/skfeature/data/COIL20.mat`
-* VGGFace link 5: `https://github.com/JethroJames/Awesome-Multi-View-Learning-Datasets`
+* VGGFace2 link 5: `https://github.com/JethroJames/Awesome-Multi-View-Learning-Datasets`
 
 After downloading, please place the corresponding `.mat` files in an accessible directory and specify the path through the command-line argument `--mat\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\_path`.
 
